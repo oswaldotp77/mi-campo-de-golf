@@ -2,12 +2,18 @@
 <html lang="es">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#2f6a2c" />
   <title>Mi Campo de Golf</title>
-  <style>html,body{margin:0;height:100%;background:#1e3d1c;overflow:hidden;touch-action:none}</style>
-  <script type="module" crossorigin src="./index-Be8IwG-k.js"></script>
+  <style>
+    html,body{margin:0;height:100%;background:#1e3d1c;overflow:hidden;touch-action:none}
+    /* Solo la parte visible: 100dvh descuenta las barras del navegador y el padding deja libre la zona de la barra flotante / raya de inicio. */
+    #juego{height:100%;height:100dvh;box-sizing:border-box;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+    #lienzo{width:100%;height:100%}
+  </style>
+  <script type="module" crossorigin src="./index-Z3STQce8.js"></script>
 </head>
 <body>
+  <div id="juego"><div id="lienzo"></div></div>
 </body>
 </html>
